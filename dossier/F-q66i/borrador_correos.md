@@ -1,6 +1,6 @@
 # Borradores (sin enviar)
 
-Adjuntar a los dos: `costura_D.jpg`, `E1_thema_quidam_uir.jpg`, `E2_cita_agustin.jpg`, `E9_inuentum_xv_vi.jpg`, `E10_inuentum_xvi_ult.jpg` y el dossier.
+Adjunto en los dos: `F-q66i_dossier.pdf` (incluye todos los recortes).
 Completar: `[NOME E COGNOME]` / `[NAME]`.
 
 ---
@@ -24,7 +24,7 @@ Vorrei chiedervi:
 - se è consultabile il lavoro di F. C. Porro, *Dal frammento al codice* (2026), per verificare se queste osservazioni vi siano già presenti e darne il giusto riconoscimento;
 - se si conosce la filza da cui proviene il frammento.
 
-La lettura è stata condotta sulle sole immagini digitali, con l'aiuto di uno strumento di intelligenza artificiale, ed è parziale: va controllata sull'originale. Allego la documentazione con i ritagli e i passi dubbi segnalati.
+La lettura è stata condotta sulle sole immagini digitali, con l'aiuto di uno strumento di intelligenza artificiale, ed è parziale: va controllata sull'originale. Allego un PDF (in spagnolo) con i ritagli e i passi dubbi segnalati.
 
 Ringraziandovi per l'attenzione, porgo cordiali saluti.
 
@@ -47,7 +47,7 @@ I would like to suggest some corrections to F-q66i, currently "Legal treatise (U
 
 **The collection and its author remain unidentified.** I could only rule out the *Quaestiones Stuttgardienses* (ed. Thaner, 1874). I have not been able to check Fransen's lists of incipits in *Traditio*, nor the other collections. If one of your canon law specialists recognises these cases, I would be grateful to know.
 
-The reading was made from the digital images only, with the help of an AI tool. It is partial and should be checked against the original. The attached file gives the image regions and marks doubtful readings.
+The reading was made from the digital images only, with the help of an AI tool. It is partial and should be checked against the original. The attached PDF (in Spanish) shows the image details and marks doubtful readings.
 
 Kind regards,
 
