@@ -98,7 +98,7 @@ Edición: Friedberg 1879, texto OCR (Internet Archive, `bub_gb_sfwfAQAAMAAJ`), b
 | Fragmento | Friedberg | Resultado |
 |---|---|---|
 | D · `xxiii q. iiii quando uult` | "Quando uult Deus concitare potestates" (C. 23 q. 4) | Coincide |
-| C · cita de Agustín | "Augustinus de talibus dicit: Multa **etiam** cum inuitis benigna quadam asperitate plectendis agenda sunt, quorum pocius utilitati consulendum est quam uoluntati" (C. 23 q. 5, carta de Pelagio, c. 42 y ss.) | Coincide, con la misma fórmula introductoria; el fragmento **omite *etiam*** |
+| C · cita de Agustín | "Augustinus de talibus dicit: Multa **etiam** cum inuitis benigna quadam asperitate plectendis agenda sunt, quorum pocius utilitati consulendum est quam uoluntati" (C. 23 q. 5 c. 42 §2, carta de Pelagio) | Coincide, con la misma fórmula introductoria; el fragmento **omite *etiam*** |
 | C · `xvi q. v possessio` | "Possessio territorii conuentum non adimit, ideoque nouae basilicae…" (C. 16 q. 5) | Coincide |
 | B · `c. xxviiii q. ii Si quis inge. Si femina` | C. 29 q. 2 c. 4 "Si quis ingenuus" y c. 5 "Si femina ingenua" | Coinciden, consecutivos |
 | A · `di. lxii nulla` | "Nulla ratio sinit" (D. 62 c. 1) | Coincide |
