@@ -1,0 +1,55 @@
+{
+  "fragment": "F-q66i",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-q66i/manifest.json",
+  "manifest_fetched": "2026-12-25T17:49:54+00:00",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Fragmentarium – International Digital Research Lab for Medieval Manuscript Fragments",
+  "metadata": {
+    "Location": "Savona",
+    "Collection Name": "Archivio Storico e Biblioteca della Diocesi di Savona-Noli",
+    "Shelfmark": "Frammenti staccati, n. 19",
+    "Title": "Legal treatise (Unidentified)",
+    "Fragmentarium ID": "F-q66i",
+    "Material": "Parchment",
+    "Document Type": "Fragment",
+    "Number of Fragment Items": "1 bifolium",
+    "Current Dimensions (in mm)": "285 x 432 mm",
+    "Online Since": "2026-11-20",
+    "Date of origin": "1201 – 1400 CE",
+    "Century": "14th century",
+    "Text Language": "Latin",
+    "Decoration": "Red"
+  },
+  "images": {
+    "Frammento_19_recto": {
+      "file": "img/Frammento_19_recto.jpg",
+      "sha256": "a6fa9b6be8e7846f36533a984c01eb72843628f37b394d097bbdfbf51c36274b",
+      "size": [
+        8960,
+        7434
+      ],
+      "manifest_size": [
+        8960,
+        7434
+      ],
+      "service": "https://fragmentarium.ms:443/loris/F-q66i/Frammento_19_recto.jp2",
+      "obtained": "2026-12-25T17:49:57+00:00",
+      "method": "full/full"
+    },
+    "Frammento_19_verso": {
+      "file": "img/Frammento_19_verso.jpg",
+      "sha256": "3ff1e3e8a423688503956794c6ca9f683787e5454eae7832c8bbe65ded9ae45c",
+      "size": [
+        7593,
+        5108
+      ],
+      "manifest_size": [
+        7593,
+        5108
+      ],
+      "service": "https://fragmentarium.ms:443/loris/F-q66i/Frammento_19_verso.jp2",
+      "obtained": "2026-12-25T17:49:59+00:00",
+      "method": "full/full"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "fragment": "F-szxp",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-szxp/manifest.json",
+  "manifest_fetched": "2026-12-25T17:45:38+00:00",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Fragmentarium – International Digital Research Lab for Medieval Manuscript Fragments",
+  "metadata": {
+    "Location": "Leipzig",
+    "Collection Name": "Universitätsbibliothek",
+    "Shelfmark": "Fragm. lat. 52",
+    "Title": "Medical Fragment (unidentified)",
+    "Fragmentarium ID": "F-szxp",
+    "Material": "Parchment",
+    "Place of origin": "Germany (?)",
+    "Document Type": "Fragment",
+    "Number of Fragment Items": "1 bifolium (partial)",
+    "Current Dimensions (in mm)": "199 x 305 mm",
+    "Online Since": "2017-08-25",
+    "Date of origin": "1301 – 1325 CE",
+    "Places": "Germany",
+    "Tags": "Topic: medicine",
+    "Century": "14th century",
+    "Text Language": "Latin",
+    "Script Type": "Northern Textualis"
+  },
+  "images": {}
+}

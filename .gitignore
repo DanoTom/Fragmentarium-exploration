@@ -1,0 +1,4 @@
+data/*/img/
+data/*/bands/
+data/*/margins/
+__pycache__/

@@ -1,0 +1,402 @@
+{
+ "Frammento_19_rectoa_01_l01-08": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   1572,
+   299,
+   1356,
+   944
+  ],
+  "column": "a",
+  "lines": [
+   1,
+   8
+  ]
+ },
+ "Frammento_19_rectoa_02_l08-15": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   1572,
+   1084,
+   1356,
+   1099
+  ],
+  "column": "a",
+  "lines": [
+   8,
+   15
+  ]
+ },
+ "Frammento_19_rectoa_03_l15-22": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   1572,
+   2024,
+   1356,
+   860
+  ],
+  "column": "a",
+  "lines": [
+   15,
+   22
+  ]
+ },
+ "Frammento_19_rectoa_04_l22-29": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   1572,
+   2725,
+   1356,
+   846
+  ],
+  "column": "a",
+  "lines": [
+   22,
+   29
+  ]
+ },
+ "Frammento_19_rectoa_05_l29-34": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   1572,
+   3412,
+   1356,
+   1403
+  ],
+  "column": "a",
+  "lines": [
+   29,
+   34
+  ]
+ },
+ "Frammento_19_rectob_01_l01-08": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   296,
+   2187,
+   850
+  ],
+  "column": "b",
+  "lines": [
+   1,
+   8
+  ]
+ },
+ "Frammento_19_rectob_02_l08-15": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   987,
+   2187,
+   984
+  ],
+  "column": "b",
+  "lines": [
+   8,
+   15
+  ]
+ },
+ "Frammento_19_rectob_03_l15-22": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   1812,
+   2187,
+   879
+  ],
+  "column": "b",
+  "lines": [
+   15,
+   22
+  ]
+ },
+ "Frammento_19_rectob_04_l22-29": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   2532,
+   2187,
+   857
+  ],
+  "column": "b",
+  "lines": [
+   22,
+   29
+  ]
+ },
+ "Frammento_19_rectob_05_l29-36": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   3230,
+   2187,
+   919
+  ],
+  "column": "b",
+  "lines": [
+   29,
+   36
+  ]
+ },
+ "Frammento_19_rectob_06_l36-41": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   2849,
+   3990,
+   2187,
+   624
+  ],
+  "column": "b",
+  "lines": [
+   36,
+   41
+  ]
+ },
+ "Frammento_19_rectoc_01_l01-08": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   338,
+   2135,
+   991
+  ],
+  "column": "c",
+  "lines": [
+   1,
+   8
+  ]
+ },
+ "Frammento_19_rectoc_02_l08-15": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   1170,
+   2135,
+   832
+  ],
+  "column": "c",
+  "lines": [
+   8,
+   15
+  ]
+ },
+ "Frammento_19_rectoc_03_l15-22": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   1843,
+   2135,
+   873
+  ],
+  "column": "c",
+  "lines": [
+   15,
+   22
+  ]
+ },
+ "Frammento_19_rectoc_04_l22-29": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   2557,
+   2135,
+   883
+  ],
+  "column": "c",
+  "lines": [
+   22,
+   29
+  ]
+ },
+ "Frammento_19_rectoc_05_l29-36": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   3281,
+   2135,
+   909
+  ],
+  "column": "c",
+  "lines": [
+   29,
+   36
+  ]
+ },
+ "Frammento_19_rectoc_06_l36-40": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   5115,
+   4031,
+   2135,
+   561
+  ],
+  "column": "c",
+  "lines": [
+   36,
+   40
+  ]
+ },
+ "Frammento_19_rectod_01_l01-08": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   7109,
+   528,
+   1452,
+   1092
+  ],
+  "column": "d",
+  "lines": [
+   1,
+   8
+  ]
+ },
+ "Frammento_19_rectod_02_l08-15": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   7109,
+   1465,
+   1452,
+   851
+  ],
+  "column": "d",
+  "lines": [
+   8,
+   15
+  ]
+ },
+ "Frammento_19_rectod_03_l15-22": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   7109,
+   2161,
+   1452,
+   868
+  ],
+  "column": "d",
+  "lines": [
+   15,
+   22
+  ]
+ },
+ "Frammento_19_rectod_04_l22-29": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   7109,
+   2874,
+   1452,
+   1013
+  ],
+  "column": "d",
+  "lines": [
+   22,
+   29
+  ]
+ },
+ "Frammento_19_rectod_05_l29-35": {
+  "folio": "Frammento_19_recto",
+  "kind": "bands",
+  "xywh": [
+   7109,
+   3732,
+   1452,
+   867
+  ],
+  "column": "d",
+  "lines": [
+   29,
+   35
+  ]
+ },
+ "Frammento_19_recto_margen-izq": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   0,
+   0,
+   1650,
+   7434
+  ]
+ },
+ "Frammento_19_recto_margen-der": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   8480,
+   0,
+   480,
+   7434
+  ]
+ },
+ "Frammento_19_recto_margen-sup": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   0,
+   0,
+   8960,
+   260
+  ]
+ },
+ "Frammento_19_recto_margen-inf": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   0,
+   4720,
+   8960,
+   2714
+  ]
+ },
+ "Frammento_19_recto_intercol-1": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   2850,
+   0,
+   100,
+   7434
+  ]
+ },
+ "Frammento_19_recto_intercol-2": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   4935,
+   0,
+   280,
+   7434
+  ]
+ },
+ "Frammento_19_recto_intercol-3": {
+  "folio": "Frammento_19_recto",
+  "kind": "margins",
+  "xywh": [
+   7150,
+   0,
+   40,
+   7434
+  ]
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "E1_thema_quidam_uir": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   2830,
+   3260,
+   2190,
+   480
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/2830,3260,2190,480/full/0/default.jpg"
+ },
+ "E2_cita_agustin": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   5120,
+   3010,
+   2140,
+   330
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/5120,3010,2140,330/full/0/default.jpg"
+ },
+ "E3_queda_ecclesia": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   5120,
+   900,
+   2140,
+   680
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/5120,900,2140,680/full/0/default.jpg"
+ },
+ "E4_error_persona_solucion": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   2830,
+   2940,
+   2190,
+   420
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/2830,2940,2190,420/full/0/default.jpg"
+ },
+ "E5_homonimo": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   2830,
+   1540,
+   2190,
+   480
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/2830,1540,2190,480/full/0/default.jpg"
+ },
+ "E6_presuncion_matrimonio": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   2830,
+   3780,
+   2190,
+   940
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/2830,3780,2190,940/full/0/default.jpg"
+ },
+ "E7_caso_nuevo_plano": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   7130,
+   3090,
+   1470,
+   720
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/7130,3090,1470,720/full/0/default.jpg"
+ },
+ "E8_caso_nuevo_solapa": {
+  "foto": "Frammento_19_verso",
+  "xywh": [
+   240,
+   3160,
+   1230,
+   760
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_verso.jp2/240,3160,1230,760/full/0/default.jpg"
+ },
+ "E9_inuentum_xv_vi": {
+  "foto": "Frammento_19_verso",
+  "xywh": [
+   3780,
+   240,
+   1990,
+   480
+  ],
+  "rot": 180,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_verso.jp2/3780,240,1990,480/full/180/default.jpg"
+ },
+ "E10_inuentum_xvi_ult": {
+  "foto": "Frammento_19_verso",
+  "xywh": [
+   240,
+   3040,
+   1230,
+   200
+  ],
+  "rot": 0,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_verso.jp2/240,3040,1230,200/full/0/default.jpg"
+ },
+ "E11_possessio_xvi_v": {
+  "foto": "Frammento_19_verso",
+  "xywh": [
+   1620,
+   220,
+   2000,
+   640
+  ],
+  "rot": 180,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_verso.jp2/1620,220,2000,640/full/180/default.jpg"
+ },
+ "E12_parche_recto": {
+  "foto": "Frammento_19_recto",
+  "xywh": [
+   4350,
+   1950,
+   1100,
+   1300
+  ],
+  "rot": 270,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_recto.jp2/4350,1950,1100,1300/full/270/default.jpg"
+ },
+ "E13_parche_verso": {
+  "foto": "Frammento_19_verso",
+  "xywh": [
+   2850,
+   2100,
+   900,
+   1400
+  ],
+  "rot": 90,
+  "url": "https://fragmentarium.ms/loris/F-q66i/Frammento_19_verso.jp2/2850,2100,900,1400/full/90/default.jpg"
+ }
+}
